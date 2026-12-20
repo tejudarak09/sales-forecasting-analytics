@@ -1,0 +1,109 @@
+{
+  "dataset": "UCI Online Retail II (Chen, 2012), CC BY 4.0",
+  "source_url": "https://archive.ics.uci.edu/dataset/502/online+retail+ii",
+  "doi": "https://doi.org/10.24432/C5CG6D",
+  "raw_rows": 1067371,
+  "date_min": "2009-12-01",
+  "date_max": "2011-12-09",
+  "exact_duplicate_rows": 34335,
+  "cancellation_rows": 19494,
+  "nonpositive_quantity_rows": 3457,
+  "nonpositive_price_rows": 2750,
+  "clean_rows": 1041670,
+  "clean_revenue_all_dates_gbp": 20972594.57,
+  "complete_months": 24,
+  "complete_months_range": "2009-12-01 to 2011-11-01",
+  "revenue_complete_months_gbp": 20333783.89,
+  "orders_complete_months": 39258,
+  "units_complete_months": 11106056,
+  "avg_monthly_revenue_gbp": 847241.0,
+  "peak_month": "2011-11-01",
+  "peak_month_revenue_gbp": 1509496.33,
+  "trough_month": "2011-02-01",
+  "trough_month_revenue_gbp": 523631.89,
+  "first_12m_revenue_gbp": 9867039.37,
+  "second_12m_revenue_gbp": 10466744.51,
+  "second_vs_first_12m_pct": 6.08,
+  "seasonal_indices": {
+    "January": 0.8183,
+    "February": 0.6159,
+    "March": 0.8361,
+    "April": 0.6228,
+    "May": 0.8911,
+    "June": 0.9012,
+    "July": 0.7616,
+    "August": 0.8157,
+    "September": 1.089,
+    "October": 1.3908,
+    "November": 1.7573,
+    "December": 1.5002
+  },
+  "strongest_seasonal_month": "November",
+  "strongest_seasonal_index": 1.7573,
+  "weakest_seasonal_month": "February",
+  "weakest_seasonal_index": 0.6159,
+  "partial_dec_2011_clean_rows": 25112,
+  "partial_dec_2011_revenue_gbp": 638810.68,
+  "backtest_holdout_months": 6,
+  "backtest_scores": {
+    "seasonal_naive": {
+      "mape_pct": 5.85,
+      "mae_gbp": 53971.18,
+      "rmse_gbp": 68658.56
+    },
+    "trend_month_ols": {
+      "mape_pct": 3.9,
+      "mae_gbp": 37739.98,
+      "rmse_gbp": 46559.53
+    },
+    "holt_linear": {
+      "mape_pct": 23.77,
+      "mae_gbp": 294345.56,
+      "rmse_gbp": 421848.74
+    }
+  },
+  "holt_train_params": {
+    "alpha": 0.9,
+    "beta": 0.2
+  },
+  "selected_model": "trend_month_ols",
+  "forecast": [
+    {
+      "month": "2011-12-01",
+      "forecast_revenue_gbp": 1119105.42,
+      "lower_band_gbp": 1027848.74,
+      "upper_band_gbp": 1210362.1
+    },
+    {
+      "month": "2012-01-01",
+      "forecast_revenue_gbp": 746999.67,
+      "lower_band_gbp": 655742.99,
+      "upper_band_gbp": 838256.35
+    },
+    {
+      "month": "2012-02-01",
+      "forecast_revenue_gbp": 613448.96,
+      "lower_band_gbp": 522192.28,
+      "upper_band_gbp": 704705.63
+    },
+    {
+      "month": "2012-03-01",
+      "forecast_revenue_gbp": 850567.89,
+      "lower_band_gbp": 759311.21,
+      "upper_band_gbp": 941824.57
+    },
+    {
+      "month": "2012-04-01",
+      "forecast_revenue_gbp": 684631.95,
+      "lower_band_gbp": 593375.27,
+      "upper_band_gbp": 775888.63
+    },
+    {
+      "month": "2012-05-01",
+      "forecast_revenue_gbp": 790160.58,
+      "lower_band_gbp": 698903.9,
+      "upper_band_gbp": 881417.26
+    }
+  ],
+  "forecast_total_6m_gbp": 4804914.47
+}

@@ -1,0 +1,4 @@
+model,mape_pct,mae_gbp,rmse_gbp
+trend_month_ols,3.9,37739.98,46559.53
+seasonal_naive,5.85,53971.18,68658.56
+holt_linear,23.77,294345.56,421848.74

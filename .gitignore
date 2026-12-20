@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Regenerable local database (rebuild with: python sql/load_to_sqlite.py)
+outputs/*.db
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Raw data (~91 MB) — in project zip, recreate from UCI (data/README.md)
+data/online_retail_ii_raw.csv
